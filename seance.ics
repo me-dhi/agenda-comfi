@@ -7,7 +7,7 @@ X-WR-CALNAME:Séance publique – AN
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
-X-WR-CALDESC:Généré automatiquement le 20261203T061618Z depuis https://www.assemblee-nationale.fr/dyn/seance-publique
+X-WR-CALDESC:Généré automatiquement le 20261204T073244Z depuis https://www.assemblee-nationale.fr/dyn/seance-publique
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31057
 DTSTAMP:20261127T135820Z
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31099
-DTSTAMP:20261203T050212Z
+DTSTAMP:20261204T061715Z
 DTSTART:20261130T150000Z
 SUMMARY:Première séance publique (80e)
 LOCATION:Assemblée nationale
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31100
-DTSTAMP:20261203T050425Z
+DTSTAMP:20261204T062233Z
 DTSTART:20261130T203000Z
 SUMMARY:Deuxième séance publique (81e)
 LOCATION:Assemblée nationale
@@ -120,7 +120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31104
-DTSTAMP:20261203T045452Z
+DTSTAMP:20261204T062101Z
 DTSTART:20261201T140000Z
 SUMMARY:Première séance publique (82e)
 LOCATION:Assemblée nationale
@@ -130,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31105
-DTSTAMP:20261203T051556Z
+DTSTAMP:20261204T063225Z
 DTSTART:20261201T203000Z
 SUMMARY:Deuxième séance publique (83e)
 LOCATION:Assemblée nationale
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31106
-DTSTAMP:20261203T051221Z
+DTSTAMP:20261204T061521Z
 DTSTART:20261202T130000Z
 SUMMARY:Première séance publique (84e)
 LOCATION:Assemblée nationale
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31107
-DTSTAMP:20261203T050659Z
+DTSTAMP:20261204T060547Z
 DTSTART:20261202T203000Z
 SUMMARY:Deuxième séance publique (85e)
 LOCATION:Assemblée nationale
@@ -160,67 +160,67 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31101
-DTSTAMP:20261203T050825Z
+DTSTAMP:20261204T062520Z
 DTSTART:20261203T080000Z
-SUMMARY:Première séance publique (1e)
+SUMMARY:Première séance publique (86e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein\nDiscussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage \nDiscussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile \nDiscussion de la proposition de loi visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique \nDiscussion de la proposition de loi visant à faire contribuer davantage les héritiers les plus fortunés \nDiscussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant \nDiscussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \nDiscussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré \nDiscussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution \nDiscussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire\n
-DTEND:20261203T090000Z
+DESCRIPTION:Discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein\nDiscussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage \nDiscussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile \n\n\n\n\n\n\n\n
+DTEND:20261203T120000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31102
-DTSTAMP:20261203T044619Z
+DTSTAMP:20261204T062837Z
 DTSTART:20261203T140000Z
-SUMMARY:Deuxième séance publique (2e)
+SUMMARY:Deuxième séance publique (87e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein\nSuite de la discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage \nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile \nSuite de la discussion de la proposition de loi visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique \nSuite de la discussion de la proposition de loi visant à faire contribuer davantage les héritiers les plus fortunés \nSuite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant \nSuite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \nSuite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré \nSuite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution \nSuite de la discussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire\n
-DTEND:20261203T150000Z
+DESCRIPTION:\nSuite de la discussion de la proposition de loi visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique \nSuite de la discussion de la proposition de loi visant à faire contribuer davantage les héritiers les plus fortunés \n\nSuite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant \n\nSuite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \nSuite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré \nSuite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution \nSuite de la discussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire\n
+DTEND:20261203T190000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31103
-DTSTAMP:20261203T044619Z
+DTSTAMP:20261204T060438Z
 DTSTART:20261203T203000Z
-SUMMARY:Troisième séance publique (e)
+SUMMARY:Troisième séance publique (88e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein\nSuite de la discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage \nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile \nSuite de la discussion de la proposition de loi visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique \nSuite de la discussion de la proposition de loi visant à faire contribuer davantage les héritiers les plus fortunés \nSuite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant \nSuite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \nSuite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré \nSuite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution \nSuite de la discussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire\n
-DTEND:20261203T213000Z
+DESCRIPTION:\n\n\nSuite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \n\n\nSuite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré \n\nSuite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution \nSuite de la discussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire\n
+DTEND:20261203T225500Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31138
-DTSTAMP:20261203T051228Z
+DTSTAMP:20261204T060025Z
 DTSTART:20261204T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\n\nSuite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes\nSuite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation \n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance\n
+DESCRIPTION:\n\n\n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \n\nDiscussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance\n
 DTEND:20261204T090000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31139
-DTSTAMP:20261203T050659Z
+DTSTAMP:20261204T062158Z
 DTSTART:20261204T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\n\nSuite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes\nSuite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation \n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance\n
+DESCRIPTION:\n\n\n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \n\nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance\n
 DTEND:20261204T150000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31140
-DTSTAMP:20261203T051228Z
+DTSTAMP:20261204T062240Z
 DTSTART:20261204T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\n\nSuite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes\nSuite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation \n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance \n
+DESCRIPTION:\n\n\n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \n\nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance \n
 DTEND:20261204T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31110
-DTSTAMP:20261203T051602Z
+DTSTAMP:20261204T063230Z
 DTSTART:20261207T150000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -230,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31111
-DTSTAMP:20261203T051603Z
+DTSTAMP:20261204T063231Z
 DTSTART:20261207T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -240,7 +240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31112
-DTSTAMP:20261203T051604Z
+DTSTAMP:20261204T063231Z
 DTSTART:20261208T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -250,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31113
-DTSTAMP:20261203T042428Z
+DTSTAMP:20261204T061137Z
 DTSTART:20261208T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -260,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31114
-DTSTAMP:20261203T043817Z
+DTSTAMP:20261204T063233Z
 DTSTART:20261208T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -270,17 +270,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31115
-DTSTAMP:20261203T051440Z
+DTSTAMP:20261204T062202Z
 DTSTART:20261209T130000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Questions au Gouvernement\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune\nDiscussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers \nDiscussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières\nÉventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants\nDiscussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal\n\nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n
+DESCRIPTION:Questions au Gouvernement\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune\nDiscussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers \nDiscussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières\nDiscussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants\nDiscussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal\n\nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n
 DTEND:20261209T140000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31116
-DTSTAMP:20261203T051606Z
+DTSTAMP:20261204T063234Z
 DTSTART:20261209T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -290,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31117
-DTSTAMP:20261203T045216Z
+DTSTAMP:20261204T061955Z
 DTSTART:20261210T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -300,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31118
-DTSTAMP:20261203T045143Z
+DTSTAMP:20261204T062144Z
 DTSTART:20261210T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -310,7 +310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31119
-DTSTAMP:20261203T045216Z
+DTSTAMP:20261204T061419Z
 DTSTART:20261210T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -320,7 +320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31120
-DTSTAMP:20261203T043817Z
+DTSTAMP:20261204T063236Z
 DTSTART:20261211T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -330,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31121
-DTSTAMP:20261203T043817Z
+DTSTAMP:20261204T063237Z
 DTSTART:20261211T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -340,7 +340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31122
-DTSTAMP:20261203T050433Z
+DTSTAMP:20261204T063238Z
 DTSTART:20261211T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -350,17 +350,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31127
-DTSTAMP:20261203T051611Z
+DTSTAMP:20261204T063238Z
 DTSTART:20261215T140000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Questions au Gouvernement\nÉventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi visant la relance et la décentralisation du logement\nDiscussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité \nDiscussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur\nDiscussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé\n
+DESCRIPTION:Questions au Gouvernement\nDiscussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité \n\nDiscussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur\nDiscussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé\n
 DTEND:20261215T150000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31128
-DTSTAMP:20261203T051612Z
+DTSTAMP:20261204T063239Z
 DTSTART:20261215T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -370,7 +370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31129
-DTSTAMP:20261203T051613Z
+DTSTAMP:20261204T063240Z
 DTSTART:20261216T130000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -380,7 +380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31130
-DTSTAMP:20261203T051613Z
+DTSTAMP:20261204T063240Z
 DTSTART:20261216T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -390,7 +390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31131
-DTSTAMP:20261203T051614Z
+DTSTAMP:20261204T063241Z
 DTSTART:20261217T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -400,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31132
-DTSTAMP:20261203T051615Z
+DTSTAMP:20261204T063242Z
 DTSTART:20261217T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -410,7 +410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31133
-DTSTAMP:20261203T051615Z
+DTSTAMP:20261204T063242Z
 DTSTART:20261217T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -420,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31135
-DTSTAMP:20261203T051616Z
+DTSTAMP:20261204T063243Z
 DTSTART:20261218T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -430,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31136
-DTSTAMP:20261203T051617Z
+DTSTAMP:20261204T063243Z
 DTSTART:20261218T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -440,7 +440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31137
-DTSTAMP:20261203T051618Z
+DTSTAMP:20261204T063244Z
 DTSTART:20261218T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
