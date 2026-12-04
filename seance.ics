@@ -7,7 +7,7 @@ X-WR-CALNAME:Séance publique – AN
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
-X-WR-CALDESC:Généré automatiquement le 20261204T073244Z depuis https://www.assemblee-nationale.fr/dyn/seance-publique
+X-WR-CALDESC:Généré automatiquement le 20261204T202052Z depuis https://www.assemblee-nationale.fr/dyn/seance-publique
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31057
 DTSTAMP:20261127T135820Z
@@ -100,7 +100,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31099
-DTSTAMP:20261204T061715Z
+DTSTAMP:20261204T191951Z
 DTSTART:20261130T150000Z
 SUMMARY:Première séance publique (80e)
 LOCATION:Assemblée nationale
@@ -110,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31100
-DTSTAMP:20261204T062233Z
+DTSTAMP:20261204T191951Z
 DTSTART:20261130T203000Z
 SUMMARY:Deuxième séance publique (81e)
 LOCATION:Assemblée nationale
@@ -120,7 +120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31104
-DTSTAMP:20261204T062101Z
+DTSTAMP:20261204T190509Z
 DTSTART:20261201T140000Z
 SUMMARY:Première séance publique (82e)
 LOCATION:Assemblée nationale
@@ -130,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31105
-DTSTAMP:20261204T063225Z
+DTSTAMP:20261204T192027Z
 DTSTART:20261201T203000Z
 SUMMARY:Deuxième séance publique (83e)
 LOCATION:Assemblée nationale
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31106
-DTSTAMP:20261204T061521Z
+DTSTAMP:20261204T192027Z
 DTSTART:20261202T130000Z
 SUMMARY:Première séance publique (84e)
 LOCATION:Assemblée nationale
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31107
-DTSTAMP:20261204T060547Z
+DTSTAMP:20261204T192028Z
 DTSTART:20261202T203000Z
 SUMMARY:Deuxième séance publique (85e)
 LOCATION:Assemblée nationale
@@ -160,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31101
-DTSTAMP:20261204T062520Z
+DTSTAMP:20261204T192029Z
 DTSTART:20261203T080000Z
 SUMMARY:Première séance publique (86e)
 LOCATION:Assemblée nationale
@@ -170,59 +170,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31102
-DTSTAMP:20261204T062837Z
+DTSTAMP:20261204T192030Z
 DTSTART:20261203T140000Z
 SUMMARY:Deuxième séance publique (87e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\nSuite de la discussion de la proposition de loi visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique \nSuite de la discussion de la proposition de loi visant à faire contribuer davantage les héritiers les plus fortunés \n\nSuite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant \n\nSuite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \nSuite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré \nSuite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution \nSuite de la discussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire\n
+DESCRIPTION:\nSuite de la discussion de la proposition de loi visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique \nSuite de la discussion de la proposition de loi visant à faire contribuer davantage les héritiers les plus fortunés \n\nSuite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant \n\nSuite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \n\n\n\n
 DTEND:20261203T190000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31103
-DTSTAMP:20261204T060438Z
+DTSTAMP:20261204T190715Z
 DTSTART:20261203T203000Z
 SUMMARY:Troisième séance publique (88e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\n\n\nSuite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \n\n\nSuite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré \n\nSuite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution \nSuite de la discussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire\n
+DESCRIPTION:\n\n\nSuite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases \n\n\nSuite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré \n\n\n\n
 DTEND:20261203T225500Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31138
-DTSTAMP:20261204T060025Z
+DTSTAMP:20261204T184522Z
 DTSTART:20261204T080000Z
-SUMMARY:Première séance publique (e)
+SUMMARY:Séance publique (89e)
 LOCATION:Assemblée nationale
 DESCRIPTION:\n\n\n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \n\nDiscussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance\n
-DTEND:20261204T090000Z
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:OMC_RUANR5L17S2027IDS31139
-DTSTAMP:20261204T062158Z
-DTSTART:20261204T140000Z
-SUMMARY:Deuxième séance publique (e)
-LOCATION:Assemblée nationale
-DESCRIPTION:\n\n\n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \n\nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance\n
-DTEND:20261204T150000Z
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:OMC_RUANR5L17S2027IDS31140
-DTSTAMP:20261204T062240Z
-DTSTART:20261204T203000Z
-SUMMARY:Troisième séance publique (e)
-LOCATION:Assemblée nationale
-DESCRIPTION:\n\n\n Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique   \n\nSuite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance \n
-DTEND:20261204T213000Z
+DTEND:20261204T100000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31110
-DTSTAMP:20261204T063230Z
+DTSTAMP:20261204T192032Z
 DTSTART:20261207T150000Z
-SUMMARY:Première séance publique (e)
+SUMMARY:Première séance publique (90e)
 LOCATION:Assemblée nationale
 DESCRIPTION:\n\nDiscussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire\n\n\nDiscussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles \n\n\n\n
 DTEND:20261207T160000Z
@@ -230,7 +210,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31111
-DTSTAMP:20261204T063231Z
+DTSTAMP:20261204T192033Z
 DTSTART:20261207T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -240,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31112
-DTSTAMP:20261204T063231Z
+DTSTAMP:20261204T192034Z
 DTSTART:20261208T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -250,7 +230,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31113
-DTSTAMP:20261204T061137Z
+DTSTAMP:20261204T192035Z
 DTSTART:20261208T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -260,7 +240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31114
-DTSTAMP:20261204T063233Z
+DTSTAMP:20261204T192036Z
 DTSTART:20261208T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -270,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31115
-DTSTAMP:20261204T062202Z
+DTSTAMP:20261204T192015Z
 DTSTART:20261209T130000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -280,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31116
-DTSTAMP:20261204T063234Z
+DTSTAMP:20261204T183455Z
 DTSTART:20261209T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -290,7 +270,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31117
-DTSTAMP:20261204T061955Z
+DTSTAMP:20261204T191336Z
 DTSTART:20261210T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -300,7 +280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31118
-DTSTAMP:20261204T062144Z
+DTSTAMP:20261204T191336Z
 DTSTART:20261210T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -310,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31119
-DTSTAMP:20261204T061419Z
+DTSTAMP:20261204T192010Z
 DTSTART:20261210T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -320,7 +300,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31120
-DTSTAMP:20261204T063236Z
+DTSTAMP:20261204T183455Z
 DTSTART:20261211T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -330,7 +310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31121
-DTSTAMP:20261204T063237Z
+DTSTAMP:20261204T192042Z
 DTSTART:20261211T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -340,7 +320,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31122
-DTSTAMP:20261204T063238Z
+DTSTAMP:20261204T192042Z
 DTSTART:20261211T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -350,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31127
-DTSTAMP:20261204T063238Z
+DTSTAMP:20261204T192043Z
 DTSTART:20261215T140000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -360,7 +340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31128
-DTSTAMP:20261204T063239Z
+DTSTAMP:20261204T192044Z
 DTSTART:20261215T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -370,7 +350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31129
-DTSTAMP:20261204T063240Z
+DTSTAMP:20261204T192045Z
 DTSTART:20261216T130000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -380,7 +360,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31130
-DTSTAMP:20261204T063240Z
+DTSTAMP:20261204T192046Z
 DTSTART:20261216T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -390,7 +370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31131
-DTSTAMP:20261204T063241Z
+DTSTAMP:20261204T192047Z
 DTSTART:20261217T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -400,7 +380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31132
-DTSTAMP:20261204T063242Z
+DTSTAMP:20261204T192048Z
 DTSTART:20261217T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -410,7 +390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31133
-DTSTAMP:20261204T063242Z
+DTSTAMP:20261204T192049Z
 DTSTART:20261217T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -420,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31135
-DTSTAMP:20261204T063243Z
+DTSTAMP:20261204T192050Z
 DTSTART:20261218T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -430,7 +410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31136
-DTSTAMP:20261204T063243Z
+DTSTAMP:20261204T192051Z
 DTSTART:20261218T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -440,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31137
-DTSTAMP:20261204T063244Z
+DTSTAMP:20261204T192052Z
 DTSTART:20261218T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
