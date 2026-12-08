@@ -7,7 +7,7 @@ X-WR-CALNAME:Séance publique – AN
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
-X-WR-CALDESC:Généré automatiquement le 20261208T011741Z depuis https://www.assemblee-nationale.fr/dyn/seance-publique
+X-WR-CALDESC:Généré automatiquement le 20261208T174150Z depuis https://www.assemblee-nationale.fr/dyn/seance-publique
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31057
 DTSTAMP:20261127T135820Z
@@ -120,7 +120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31104
-DTSTAMP:20261208T001447Z
+DTSTAMP:20261208T164121Z
 DTSTART:20261201T140000Z
 SUMMARY:Première séance publique (82e)
 LOCATION:Assemblée nationale
@@ -130,7 +130,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31105
-DTSTAMP:20261208T001447Z
+DTSTAMP:20261208T164122Z
 DTSTART:20261201T203000Z
 SUMMARY:Deuxième séance publique (83e)
 LOCATION:Assemblée nationale
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31106
-DTSTAMP:20261207T235208Z
+DTSTAMP:20261208T164123Z
 DTSTART:20261202T130000Z
 SUMMARY:Première séance publique (84e)
 LOCATION:Assemblée nationale
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31107
-DTSTAMP:20261208T001718Z
+DTSTAMP:20261208T164124Z
 DTSTART:20261202T203000Z
 SUMMARY:Deuxième séance publique (85e)
 LOCATION:Assemblée nationale
@@ -160,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31101
-DTSTAMP:20261207T235756Z
+DTSTAMP:20261208T164125Z
 DTSTART:20261203T080000Z
 SUMMARY:Première séance publique (86e)
 LOCATION:Assemblée nationale
@@ -170,7 +170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31102
-DTSTAMP:20261207T234818Z
+DTSTAMP:20261208T163720Z
 DTSTART:20261203T140000Z
 SUMMARY:Deuxième séance publique (87e)
 LOCATION:Assemblée nationale
@@ -180,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31103
-DTSTAMP:20261207T234207Z
+DTSTAMP:20261208T161600Z
 DTSTART:20261203T203000Z
 SUMMARY:Troisième séance publique (88e)
 LOCATION:Assemblée nationale
@@ -190,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31138
-DTSTAMP:20261208T001721Z
+DTSTAMP:20261208T163551Z
 DTSTART:20261204T080000Z
 SUMMARY:Séance publique (89e)
 LOCATION:Assemblée nationale
@@ -200,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31110
-DTSTAMP:20261207T234106Z
+DTSTAMP:20261208T163853Z
 DTSTART:20261207T150000Z
 SUMMARY:Séance publique (90e)
 LOCATION:Assemblée nationale
@@ -209,38 +209,28 @@ DTEND:20261207T183500Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:OMC_RUANR5L17S2027IDS31111
-DTSTAMP:20261208T001723Z
-DTSTART:20261207T203000Z
-SUMMARY:Deuxième séance publique (e)
-LOCATION:Assemblée nationale
-DESCRIPTION:\n\nSuite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire\n\nSuite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles \n\n
-DTEND:20261207T213000Z
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31112
-DTSTAMP:20261208T001723Z
+DTSTAMP:20261208T162904Z
 DTSTART:20261208T080000Z
-SUMMARY:Première séance publique (e)
+SUMMARY:Première séance publique (91e)
 LOCATION:Assemblée nationale
 DESCRIPTION:Questions orales sans débat (salle Lamartine)
-DTEND:20261208T090000Z
+DTEND:20261208T113000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31113
-DTSTAMP:20261208T000242Z
+DTSTAMP:20261208T163259Z
 DTSTART:20261208T140000Z
-SUMMARY:Deuxième séance publique (e)
+SUMMARY:Deuxième séance publique (92e)
 LOCATION:Assemblée nationale
 DESCRIPTION:Questions au Gouvernement\n\nDiscussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n\n\n\n
-DTEND:20261208T150000Z
+DTEND:20261208T154500Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31114
-DTSTAMP:20261208T001429Z
+DTSTAMP:20261208T164131Z
 DTSTART:20261208T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -250,9 +240,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31115
-DTSTAMP:20261207T234726Z
+DTSTAMP:20261208T163009Z
 DTSTART:20261209T130000Z
-SUMMARY:Première séance publique (e)
+SUMMARY:Première séance publique (93e)
 LOCATION:Assemblée nationale
 DESCRIPTION:Questions au Gouvernement\nDiscussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants\nDiscussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal\nDiscussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières\nDiscussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers \nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune\n\nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n
 DTEND:20261209T140000Z
@@ -260,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31116
-DTSTAMP:20261207T234537Z
+DTSTAMP:20261208T162809Z
 DTSTART:20261209T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -270,37 +260,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31117
-DTSTAMP:20261208T001726Z
+DTSTAMP:20261208T162959Z
 DTSTART:20261210T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive \nDiscussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local \nDiscussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie \nDiscussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois \nDiscussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques \nDiscussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie \nDiscussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés \nDiscussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF\nDiscussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France \n
+DESCRIPTION:Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF\nDiscussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France \nDiscussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie \nDiscussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois \nDiscussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive \nDiscussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local \nDiscussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie \nDiscussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés \nDiscussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques \n
 DTEND:20261210T090000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31118
-DTSTAMP:20261208T001727Z
+DTSTAMP:20261208T160944Z
 DTSTART:20261210T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive \nSuite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local \nSuite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie \nSuite de la discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois \nSuite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques \nSuite de la discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie \nSuite de la discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés \nSuite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF\nSuite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France \n
+DESCRIPTION:Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF\nSuite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France \nSuite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie \nSuite de la discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois \nSuite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive \nSuite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local \nSuite de la discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie \nSuite de la discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés \nSuite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques \n
 DTEND:20261210T150000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31119
-DTSTAMP:20261207T234245Z
+DTSTAMP:20261208T163404Z
 DTSTART:20261210T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive \nSuite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local \nSuite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie \nSuite de la discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois \nSuite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques \nSuite de la discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie \nSuite de la discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés \nSuite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF\nSuite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France \n
+DESCRIPTION:Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF\nSuite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France \nSuite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie \nSuite de la discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois \nSuite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive \nSuite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local \nSuite de la discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie \nSuite de la discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés \nSuite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques \n
 DTEND:20261210T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31120
-DTSTAMP:20261208T001729Z
+DTSTAMP:20261208T164136Z
 DTSTART:20261211T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -310,127 +300,147 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31121
-DTSTAMP:20261208T001730Z
+DTSTAMP:20261208T164137Z
 DTSTART:20261211T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\nÉventuellement, discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027\n
+DESCRIPTION:Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n\n\nÉventuellement, discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027\n
 DTEND:20261211T150000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31122
-DTSTAMP:20261208T001731Z
+DTSTAMP:20261208T164138Z
 DTSTART:20261211T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n\nSuite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027\n
+DESCRIPTION:Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n\n\nSuite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027\n\n
 DTEND:20261211T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:OMC_RUANR5L17S2027IDS31150
+DTSTAMP:20261208T164139Z
+DTSTART:20261214T150000Z
+SUMMARY:Première séance publique (e)
+LOCATION:Assemblée nationale
+DESCRIPTION:Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur\nDiscussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant\n\nÉventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes\nDiscussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales \nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\nÉventuellement, suite de la nouvelle lecture du projet de loi de finances pour 2027\n
+DTEND:20261214T160000Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OMC_RUANR5L17S2027IDS31151
+DTSTAMP:20261208T164140Z
+DTSTART:20261214T203000Z
+SUMMARY:Deuxième séance publique (e)
+LOCATION:Assemblée nationale
+DESCRIPTION:Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur\nSuite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant\nSuite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité\n\nSuite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes\nSuite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales \nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\nSuite de la nouvelle lecture du projet de loi de finances pour 2027\n
+DTEND:20261214T213000Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31127
-DTSTAMP:20261208T001732Z
+DTSTAMP:20261208T164140Z
 DTSTART:20261215T140000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Questions au Gouvernement\nDiscussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité \n\nDiscussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur\nDiscussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé\n
+DESCRIPTION:Questions au Gouvernement\nDiscussion sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle\n\n\nNouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n\n\n
 DTEND:20261215T150000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31128
-DTSTAMP:20261208T001733Z
+DTSTAMP:20261208T164141Z
 DTSTART:20261215T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\n\n\nSuite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé\n
+DESCRIPTION:Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle\n\n\n\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n\n
 DTEND:20261215T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31129
-DTSTAMP:20261208T001734Z
+DTSTAMP:20261208T164142Z
 DTSTART:20261216T130000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Questions au Gouvernement\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes\nDiscussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales\nÉventuellement, discussion, sur le rapport de la CMP, de la proposition de loi visant au renforcement de l’attractivité de l’épargne salariale et à la mise en œuvre d’une procédure de déblocage exceptionnelle\nÉventuellement, discussion, sur le rapport de la CMP, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant \nSuite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé\n
+DESCRIPTION:Questions au Gouvernement\nSuite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle\n\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n\n\n\n\n
 DTEND:20261216T140000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31130
-DTSTAMP:20261208T001734Z
+DTSTAMP:20261208T164143Z
 DTSTART:20261216T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé
+DESCRIPTION:Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle\n\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n
 DTEND:20261216T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31131
-DTSTAMP:20261208T001735Z
+DTSTAMP:20261208T164144Z
 DTSTART:20261217T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé
+DESCRIPTION:\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n
 DTEND:20261217T090000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31132
-DTSTAMP:20261208T001736Z
+DTSTAMP:20261208T164144Z
 DTSTART:20261217T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé
+DESCRIPTION:\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n
 DTEND:20261217T150000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31133
-DTSTAMP:20261208T001736Z
+DTSTAMP:20261208T164145Z
 DTSTART:20261217T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé
+DESCRIPTION:\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n
 DTEND:20261217T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31135
-DTSTAMP:20261208T001737Z
+DTSTAMP:20261208T164146Z
 DTSTART:20261218T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé
+DESCRIPTION:\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n
 DTEND:20261218T090000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31136
-DTSTAMP:20261208T001738Z
+DTSTAMP:20261208T164147Z
 DTSTART:20261218T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé
+DESCRIPTION:\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n
 DTEND:20261218T150000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31137
-DTSTAMP:20261208T001739Z
+DTSTAMP:20261208T164148Z
 DTSTART:20261218T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé
+DESCRIPTION:\nSuite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement\n
 DTEND:20261218T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31142
-DTSTAMP:20261208T001740Z
+DTSTAMP:20261208T164149Z
 DTSTART:20270105T140000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -440,11 +450,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31143
-DTSTAMP:20261208T001741Z
+DTSTAMP:20261208T164150Z
 DTSTART:20270105T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)
+DESCRIPTION:Suite du débat sur le thème : « Pour un emprunt citoyen national afin de desserrer l’étau de la dette » (salle Lamartine)\nDébat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)\n
 DTEND:20270105T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
