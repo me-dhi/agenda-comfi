@@ -7,7 +7,7 @@ X-WR-CALNAME:Séance publique – AN
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
-X-WR-CALDESC:Généré automatiquement le 20261209T031624Z depuis https://www.assemblee-nationale.fr/dyn/seance-publique
+X-WR-CALDESC:Généré automatiquement le 20261209T195908Z depuis https://www.assemblee-nationale.fr/dyn/seance-publique
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31057
 DTSTAMP:20261127T135820Z
@@ -140,7 +140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31106
-DTSTAMP:20261209T021556Z
+DTSTAMP:20261209T185846Z
 DTSTART:20261202T130000Z
 SUMMARY:Première séance publique (84e)
 LOCATION:Assemblée nationale
@@ -150,7 +150,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31107
-DTSTAMP:20261209T021556Z
+DTSTAMP:20261209T185847Z
 DTSTART:20261202T203000Z
 SUMMARY:Deuxième séance publique (85e)
 LOCATION:Assemblée nationale
@@ -160,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31101
-DTSTAMP:20261209T020956Z
+DTSTAMP:20261209T185847Z
 DTSTART:20261203T080000Z
 SUMMARY:Première séance publique (86e)
 LOCATION:Assemblée nationale
@@ -170,7 +170,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31102
-DTSTAMP:20261209T021126Z
+DTSTAMP:20261209T184455Z
 DTSTART:20261203T140000Z
 SUMMARY:Deuxième séance publique (87e)
 LOCATION:Assemblée nationale
@@ -180,7 +180,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31103
-DTSTAMP:20261209T021559Z
+DTSTAMP:20261209T185849Z
 DTSTART:20261203T203000Z
 SUMMARY:Troisième séance publique (88e)
 LOCATION:Assemblée nationale
@@ -190,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31138
-DTSTAMP:20261209T021600Z
+DTSTAMP:20261209T184229Z
 DTSTART:20261204T080000Z
 SUMMARY:Séance publique (89e)
 LOCATION:Assemblée nationale
@@ -200,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31110
-DTSTAMP:20261209T021601Z
+DTSTAMP:20261209T184507Z
 DTSTART:20261207T150000Z
 SUMMARY:Séance publique (90e)
 LOCATION:Assemblée nationale
@@ -210,7 +210,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31112
-DTSTAMP:20261209T021602Z
+DTSTAMP:20261209T185852Z
 DTSTART:20261208T080000Z
 SUMMARY:Première séance publique (91e)
 LOCATION:Assemblée nationale
@@ -220,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31113
-DTSTAMP:20261209T014854Z
+DTSTAMP:20261209T183530Z
 DTSTART:20261208T140000Z
 SUMMARY:Deuxième séance publique (92e)
 LOCATION:Assemblée nationale
@@ -230,27 +230,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31115
-DTSTAMP:20261209T020152Z
+DTSTAMP:20261209T183732Z
 DTSTART:20261209T130000Z
-SUMMARY:Première séance publique (93e)
+SUMMARY:Séance publique (93e)
 LOCATION:Assemblée nationale
 DESCRIPTION:Questions au Gouvernement\nDiscussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants\nDiscussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal\nDiscussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières\nDiscussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers \nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune\n\n\n
-DTEND:20261209T140000Z
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:OMC_RUANR5L17S2027IDS31116
-DTSTAMP:20261209T020211Z
-DTSTART:20261209T203000Z
-SUMMARY:Deuxième séance publique (e)
-LOCATION:Assemblée nationale
-DESCRIPTION:Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants\nSuite de la discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal\nSuite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières\nSuite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part\nSuite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers \nSuite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune\n\n\n
-DTEND:20261209T213000Z
+DTEND:20261209T185500Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31117
-DTSTAMP:20261209T021457Z
+DTSTAMP:20261209T184402Z
 DTSTART:20261210T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -260,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31118
-DTSTAMP:20261209T021606Z
+DTSTAMP:20261209T184402Z
 DTSTART:20261210T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -270,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31119
-DTSTAMP:20261209T021457Z
+DTSTAMP:20261209T182848Z
 DTSTART:20261210T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -280,17 +270,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31120
-DTSTAMP:20261209T021608Z
+DTSTAMP:20261209T184529Z
 DTSTART:20261211T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
-DESCRIPTION:\nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n
+DESCRIPTION:Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)\nVote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 115 députés\nVote sur la motion de censure déposée par M. Vallaud et 59 députés\n\nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\n
 DTEND:20261211T090000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31121
-DTSTAMP:20261209T021609Z
+DTSTAMP:20261209T185856Z
 DTSTART:20261211T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -300,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31122
-DTSTAMP:20261209T021610Z
+DTSTAMP:20261209T185857Z
 DTSTART:20261211T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -309,10 +299,20 @@ DTEND:20261211T213000Z
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:OMC_RUANR5L17S2027IDS31150
-DTSTAMP:20261209T021611Z
-DTSTART:20261214T150000Z
+UID:OMC_RUANR5L17S2027IDS31165
+DTSTAMP:20261209T185857Z
+DTSTART:20261214T080000Z
 SUMMARY:Première séance publique (e)
+LOCATION:Assemblée nationale
+DESCRIPTION:Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\nÉventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027\n
+DTEND:20261214T090000Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OMC_RUANR5L17S2027IDS31150
+DTSTAMP:20261209T185858Z
+DTSTART:20261214T150000Z
+SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
 DESCRIPTION:Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur\nDiscussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant\n\nÉventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité\nDiscussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes\nDiscussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales \nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\nÉventuellement, suite de la nouvelle lecture du projet de loi de finances pour 2027\n
 DTEND:20261214T160000Z
@@ -320,9 +320,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31151
-DTSTAMP:20261209T021612Z
+DTSTAMP:20261209T185859Z
 DTSTART:20261214T203000Z
-SUMMARY:Deuxième séance publique (e)
+SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
 DESCRIPTION:Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur\nSuite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant\nSuite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité\n\nSuite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes\nSuite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales \nSuite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027\nSuite de la nouvelle lecture du projet de loi de finances pour 2027\n
 DTEND:20261214T213000Z
@@ -330,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31127
-DTSTAMP:20261209T021612Z
+DTSTAMP:20261209T184304Z
 DTSTART:20261215T140000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -340,7 +340,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31128
-DTSTAMP:20261209T021613Z
+DTSTAMP:20261209T185900Z
 DTSTART:20261215T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -350,7 +350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31129
-DTSTAMP:20261209T021614Z
+DTSTAMP:20261209T184304Z
 DTSTART:20261216T130000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -360,7 +360,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31130
-DTSTAMP:20261209T021615Z
+DTSTAMP:20261209T185901Z
 DTSTART:20261216T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -370,7 +370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31131
-DTSTAMP:20261209T021616Z
+DTSTAMP:20261209T184305Z
 DTSTART:20261217T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -380,7 +380,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31132
-DTSTAMP:20261209T021617Z
+DTSTAMP:20261209T185902Z
 DTSTART:20261217T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -390,7 +390,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31133
-DTSTAMP:20261209T021617Z
+DTSTAMP:20261209T184305Z
 DTSTART:20261217T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -400,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31135
-DTSTAMP:20261209T021618Z
+DTSTAMP:20261209T185904Z
 DTSTART:20261218T080000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -410,7 +410,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31136
-DTSTAMP:20261209T021619Z
+DTSTAMP:20261209T184306Z
 DTSTART:20261218T140000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -420,7 +420,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31137
-DTSTAMP:20261209T021620Z
+DTSTAMP:20261209T184306Z
 DTSTART:20261218T203000Z
 SUMMARY:Troisième séance publique (e)
 LOCATION:Assemblée nationale
@@ -430,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31142
-DTSTAMP:20261209T021621Z
+DTSTAMP:20261209T185906Z
 DTSTART:20270105T140000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -440,7 +440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31143
-DTSTAMP:20261209T021621Z
+DTSTAMP:20261209T185906Z
 DTSTART:20270105T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
@@ -450,7 +450,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31144
-DTSTAMP:20261209T021622Z
+DTSTAMP:20261209T185907Z
 DTSTART:20270106T130000Z
 SUMMARY:Première séance publique (e)
 LOCATION:Assemblée nationale
@@ -460,7 +460,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:OMC_RUANR5L17S2027IDS31145
-DTSTAMP:20261209T021623Z
+DTSTAMP:20261209T185908Z
 DTSTART:20270106T203000Z
 SUMMARY:Deuxième séance publique (e)
 LOCATION:Assemblée nationale
